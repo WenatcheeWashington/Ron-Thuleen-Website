@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+ 
+<title>Ron Thuleen | Author, Songwriter & Outdoor Writer</title>
+ 
+<meta name="description" content="Official website of Ron Thuleen, author, songwriter, poet, and outdoor writer. Discover books, stories, music, and more.">
+ 
+<style>
+ 
+:root{
+    --dark:#2d241d;
+    --accent:#a9773a;
+    --light:#f7f4ef;
+    --white:#ffffff;
+}
+ 
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+ 
+html{
+    scroll-behavior:smooth;
+}
+ 
+body{
+    font-family:Georgia, serif;
+    background:var(--light);
+    color:#333;
+    line-height:1.7;
+}
+ 
+header{
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("assets/images/hero.jpg");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:130px 20px;
+}
+ 
+header h1{
+    font-size:4rem;
+    margin-bottom:15px;
+}
+ 
+header p{
+    font-size:1.3rem;
+}
+ 
+nav{
+    background:var(--dark);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+ 
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+ 
+nav a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:16px 20px;
+    font-weight:bold;
+}
+ 
+nav a:hover{
+    background:var(--accent);
+}
+ 
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:70px 25px;
+}
+ 
+h2{
+    color:var(--dark);
+    margin-bottom:25px;
+    border-bottom:4px solid var(--accent);
+    display:inline-block;
+    padding-bottom:6px;
+}
+ 
+.card{
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    margin-bottom:25px;
+}
+ 
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+ 
+.book,
+.album{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+ 
+.cover{
+    height:300px;
+    background:#ddd;
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:15px;
+    color:#666;
+    font-weight:bold;
+}
+ 
+.music-player{
+    background:white;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 2px 10px rgba(0,0,0,.12);
+}
+ 
+audio{
+    width:100%;
+    margin:15px 0;
+}
+ 
+.playlist button{
+    display:block;
+    width:100%;
+    margin:8px 0;
+    padding:12px;
+    background:#f2f2f2;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    text-align:left;
+}
+ 
+.playlist button:hover{
+    background:#e1c08d;
+}
+ 
+.hero-quote{
+    font-style:italic;
+    margin-top:20px;
+}
+ 
+.contact a{
+    color:var(--accent);
+    text-decoration:none;
+}
+ 
+.contact a:hover{
+    text-decoration:underline;
+}
+ 
+footer{
+    background:var(--dark);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+ 
+@media (max-width:700px){
+ 
+    header h1{
+        font-size:2.5rem;
+    }
+ 
+    header p{
+        font-size:1rem;
+    }
+}
+ 
+</style>
+</head>
+ 
+<body>
+ 
+<header>
+ 
+<h1>Ron Thuleen</h1>
+ 
+<p>
+Author • Songwriter • Poet • Outdoor Writer
+</p>
+ 
+<p class="hero-quote">
+Stories, songs, and experiences rooted in rural America,
+family traditions, faith, service, and the outdoors.
+</p>
+ 
+</header>
+ 
+<nav>
+ 
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#books">Books</a></li>
+<li><a href="#music">Music</a></li>
+<li><a href="#writing">Articles</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+ 
+</nav>
+ 
+<section id="about">
+ 
+<h2>About Ron</h2>
+ 
+<div class="card">
+ 
+<p>
+Ron Thuleen is an independent author, poet, songwriter, musician,
+and outdoor writer based in Washington State.
+His work reflects a lifetime of experiences shaped by Minnesota farm
+roots, military service, hunting, fishing, family traditions,
+and the stories of everyday people.
+</p>
+ 
+<br>
+ 
+<p>
+His writing and songs explore themes of resilience, faith,
+love, redemption, work, memory, and the outdoors.
+</p>
+ 
+</div>
+ 
+</section>
+ 
+<section id="books">
+ 
+<h2>Books</h2>
+ 
+<div class="grid">
+ 
+<div class="book">
+<div class="cover">Book Cover</div>
+<h3>The Farmer</h3>
+<p>Rural life, tradition, and family values.</p>
+</div>
+ 
+<div class="book">
+<div class="cover">Book Cover</div>
+<h3>Paradox</h3>
+<p>Reflections and observations on life.</p>
+</div>
+ 
+<div class="book">
+<div class="cover">Book Cover</div>
+<h3>Short Stories and Tall Tales</h3>
+<p>Stories inspired by real-life experiences.</p>
+</div>
+ 
+</div>
+ 
+</section>
+ 
+<section id="music">
+ 
+<h2>Music</h2>
+ 
+<div class="music-player">
+ 
+<h3 id="nowPlaying">
+Now Playing: Where You Once Stood
+</h3>
+ 
+<audio id="audioPlayer" controls>
+<source src="assets/music/where-you-once-stood.mp3" type="audio/mpeg">
+Your browser does not support audio playback.
+</audio>
+ 
+<div class="playlist">
+ 
+<button onclick="playSong('assets/music/where-you-once-stood.mp3','Where You Once Stood')">
+🎵 Where You Once Stood
+</button>
+ 
+<button onclick="playSong('assets/music/angels-and-whiskey.mp3','Angels and Whiskey')">
+🎵 Angels and Whiskey
+</button>
+ 
+<button onclick="playSong('assets/music/working-mans-hands.mp3','Working Man\\'s Hands')">
+🎵 Working Man's Hands
+</button>
+ 
+<button onclick="playSong('assets/music/still-time.mp3','Still Time')">
+🎵 Still Time
+</button>
+ 
+<button onclick="playSong('assets/music/ride-your-ride.mp3','Ride Your Ride')">
+🎵 Ride Your Ride
+</button>
+ 
+<button onclick="playSong('assets/music/bayou-life.mp3','Bayou Life')">
+🎵 Bayou Life
+</button>
+ 
+<button onclick="playSong('assets/music/eight-seconds.mp3','Eight Seconds')">
+🎵 Eight Seconds
+</button>
+ 
+</div>
+ 
+</div>
+ 
+<br>
+ 
+<div class="album">
+ 
+<div class="cover">
+Album Cover
+</div>
+ 
+<h3>Angels and Whiskey</h3>
+ 
+<p>
+Country and Americana songs exploring life,
+faith, family, redemption, and second chances.
+</p>
+ 
+</div>
+ 
+</section>
+ 
+<section id="writing">
+ 
+<h2>Outdoor Writing</h2>
+ 
+<div class="card">
+ 
+<p>
+Articles and stories inspired by hunting, fishing,
+wildlife, conservation, and rural life.
+</p>
+ 
+<br>
+ 
+<ul>
+<li>Minnesota farm memories</li>
+<li>Conservation stories</li>
+<li>Hunting and fishing adventures</li>
+<li>Stories about family traditions and the outdoors</li>
+</ul>
+ 
+</div>
+ 
+</section>
+ 
+<section id="contact">
+ 
+<h2>Contact</h2>
+ 
+<div class="card contact">
+ 
+<p>
+For speaking engagements, writing opportunities,
+song pitching, collaborations, or general inquiries:
+</p>
+ 
+<br>
+ 
+<p>Email: your-email@example.com</p>
+ 
+<p>Bandcamp: Add Your Link</p>
+ 
+<p>YouTube: Add Your Link</p>
+ 
+<p>Spotify: Add Your Link</p>
+ 
+<p>Facebook: Add Your Link</p>
+ 
+</div>
+ 
+</section>
+ 
+<footer>
+ 
+<p>
+© 2026 Ron Thuleen. All Rights Reserved.
+</p>
+ 
+</footer>
+ 
+<script>
+ 
+function playSong(file,title){
+ 
+    const player =
+    document.getElementById('audioPlayer');
+ 
+    player.src = file;
+ 
+    player.play();
+ 
+    document.getElementById('nowPlaying').innerText =
+    'Now Playing: ' + title;
+}
+ 
+</script>
+ 
+</body>
+</html>
+After uploading this to GitHub Pages, create these folders:
+
+
+
+assets/
+├── images/
+│   └── hero.jpg
+└── music/
+    ├── where-you-once-stood.mp3
+    ├── angels-and-whiskey.mp3
+    ├── working-mans-hands.mp3
+    ├── still-time.mp3
+    ├── ride-your-ride.mp3
+    ├── bayou-life.mp3
+    └── eight-seconds.mp3
