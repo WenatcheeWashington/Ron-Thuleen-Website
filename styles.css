@@ -173,7 +173,9 @@ a { color: inherit; }
 .contact-details { border-left: 1px solid rgba(255,255,255,.18); padding-left: 55px; }
 .contact-details p { max-width: 430px; color: #bbc1bd; margin: 6px 0 28px; }
 .email-link { font-family: "Playfair Display", serif; font-size: clamp(21px, 2vw, 30px); text-decoration: none; border-bottom: 1px solid #aeb6b1; }
-.paypal-link { display: block; width: fit-content; margin-top: 0; padding-bottom: 4px; color: #009cde; font-size: 14px; font-weight: 600; text-decoration: none; border-bottom: 1px solid currentColor; }
+.paypal-link { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; margin: 0 0 16px; padding: 10px 24px; background: var(--ink); color: var(--paper); font-size: 14px; font-weight: 600; text-decoration: none; }
+.paypal-link:hover { background: var(--forest); }
+.paypal-link:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
 .socials { display: flex; gap: 24px; margin-top: 38px; }
 .socials a { color: #d7dbd8; text-decoration: none; text-transform: uppercase; letter-spacing: 1.5px; font-size: 10px; }
 footer { height: 110px; padding: 0 4.5vw; display: flex; align-items: center; justify-content: space-between; background: #111915; color: #aeb5b0; }
