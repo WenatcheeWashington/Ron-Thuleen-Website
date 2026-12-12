@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9aa69a"/>
+      <stop offset=".58" stop-color="#d1c7a8"/>
+      <stop offset="1" stop-color="#9a7b55"/>
+    </linearGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4c5a43"/>
+      <stop offset="1" stop-color="#24352b"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="4" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="table" tableValues="0 .08"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <circle cx="1180" cy="290" r="75" fill="#eee3bd" opacity=".7"/>
+  <path d="M0 610 C220 520 430 600 660 530 C900 460 1160 520 1600 410 L1600 700 L0 720Z" fill="#53604d" opacity=".9"/>
+  <path d="M0 650 C250 590 480 660 760 575 C1050 490 1300 565 1600 490 L1600 1000 L0 1000Z" fill="url(#field)"/>
+  <path d="M680 1000 C740 860 820 740 950 610 C1030 530 1130 470 1220 430 C1030 560 910 700 870 1000Z" fill="#c1ad82" opacity=".85"/>
+  <path d="M0 790 C260 720 450 770 650 700 C880 620 1200 680 1600 580 L1600 1000 L0 1000Z" fill="#344537" opacity=".78"/>
+  <g fill="#1e3025" opacity=".95">
+    <path d="M90 610l35-125 35 125z"/><rect x="121" y="590" width="8" height="120"/>
+    <path d="M230 570l45-150 45 150z"/><rect x="271" y="550" width="9" height="150"/>
+    <path d="M1430 490l48-160 48 160z"/><rect x="1474" y="475" width="10" height="190"/>
+  </g>
+  <rect width="1600" height="1000" filter="url(#grain)" opacity=".6"/>
+</svg>

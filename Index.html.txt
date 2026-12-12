@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
  
-<title>Ron Thuleen | Author, Songwriter & Outdoor Writer</title>
+<title>Ron Thuleen | Author, Songwriter, Poet & Outdoor Writer</title>
  
 <meta name="description" content="Official website of Ron Thuleen, author, songwriter, poet, and outdoor writer. Discover books, stories, music, and more.">
  
@@ -254,20 +254,32 @@ love, redemption, work, memory, and the outdoors.
  
 <div class="book">
 <div class="cover">Book Cover</div>
-<h3>The Farmer</h3>
+<h3>Three Generations That Answered The Call</h3>
+<p>A family story of service across generations.</p>
+</div>
+ 
+<div class="book">
+<div class="cover">Book Cover</div>
+<h3>The Farm</h3>
 <p>Rural life, tradition, and family values.</p>
 </div>
  
 <div class="book">
 <div class="cover">Book Cover</div>
-<h3>Paradox</h3>
-<p>Reflections and observations on life.</p>
+<h3>Poems To Ponder</h3>
+<p>Poetry for reflection, remembrance, and everyday life.</p>
 </div>
- 
+
 <div class="book">
 <div class="cover">Book Cover</div>
-<h3>Short Stories and Tall Tales</h3>
+<h3>Short Stories & Tall Tales</h3>
 <p>Stories inspired by real-life experiences.</p>
+</div>
+
+<div class="book">
+<div class="cover">Book Cover</div>
+<h3>Paradox</h3>
+<p>Observations and stories on the meaning of life.</p>
 </div>
  
 </div>
