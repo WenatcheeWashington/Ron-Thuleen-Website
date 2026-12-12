@@ -19,7 +19,7 @@ const nowPlaying = document.getElementById("nowPlaying");
 const trackNumber = document.getElementById("trackNumber");
 const progressBar = document.getElementById("progressBar");
 const tracks = [...document.querySelectorAll(".track")];
-let activeTrack = tracks[0];
+let activeTrack = document.querySelector(".track.active") || tracks[0];
 
 function selectTrack(track, autoplay = true) {
   tracks.forEach((item) => item.classList.remove("active"));
@@ -60,7 +60,9 @@ playButton.addEventListener("click", () => {
   if (!player.src) {
     selectTrack(activeTrack);
   } else if (player.paused) {
-    player.play().catch(() => {});
+    player.play().catch((error) => {
+      console.warn("Audio playback could not start:", error);
+    });
   } else {
     player.pause();
   }
